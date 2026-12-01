@@ -58,7 +58,7 @@ app.add_middleware(
     CORSMiddleware,
     # TODO: replace wildcard origin with explicit origins before production.
     allow_origins=["*"],
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
