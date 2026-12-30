@@ -9,6 +9,10 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+### Changed
+
+- Install psxdata 1.5.0 from PyPI instead of the GitHub release archive. Same version.
+
 ---
 
 ## [0.8.0] — 2026-11-13
